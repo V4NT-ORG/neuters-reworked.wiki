@@ -1,0 +1,1 @@
+* [maud](https://github.com/lambda-fairy/maud), a fast and intuitive inline html macro
