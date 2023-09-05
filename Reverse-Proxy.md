@@ -1,3 +1,6 @@
+#### NGINX
+
+```
 server {
     listen 443 ssl;
     listen [::]:443 ssl;
@@ -43,3 +46,4 @@ server {
     server_name changethis;
     return 301 https://changethis$request_uri;
 }
+```
